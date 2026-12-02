@@ -1,6 +1,6 @@
 # Both Doors: Lean 4 for developers and mathematicians
 
-Course materials for *Lean 4 for Mathematicians, Developers and Systems Implementors*, in one place: the course text, every piece of code the lessons show, and the plan for the companion video series.
+Course materials for *Lean 4 for Mathematicians, Developers and Systems Implementors*, in one place: the course text and every piece of code the lessons show.
 
 **This is an independent project.** The author is not a member of the Lean FRO, the Mathlib Initiative, the Mathlib maintainers or any other body that develops or governs Lean. Nothing here is official or endorsed. For Lean itself go to [lean-lang.org](https://lean-lang.org) and the Lean Zulip. "Lean" is used only to name the language this course is about.
 
@@ -12,7 +12,6 @@ Course materials for *Lean 4 for Mathematicians, Developers and Systems Implemen
 | `code/lean-core/` | Lean examples that need only core Lean |
 | `code/lean-mathlib/` | Lean examples that need Mathlib, with the `lakefile.toml`, toolchain and manifest they were compiled against |
 | `code/csharp/`, `code/java/`, `code/python/` | The C#, Java and Python the lessons compare Lean with |
-| `video/` | The companion series: style frames, style guide, sound guide, an Episode 1 storyboard, the series plan (113 episodes, 33 outlined in full), and the channel art |
 | `check.sh` | Builds and runs the examples and prints what happened |
 
 ## What was checked
@@ -22,7 +21,7 @@ The course's rule is to say what was run and what was not. The same applies here
 - **Versions used:** Lean 4.36.0, Mathlib v4.36.0, .NET 10, OpenJDK 27.0.1.1, Python 3.9, on macOS.
 - **Run from this folder layout on 2 December 2026:** every file in `code/lean-core/`, the C# projects (build), the Java files (compile) and the Python scripts.
 - **Compiled in the author's working project, not re-run from a fresh clone:** the files in `code/lean-mathlib/`. Building them needs Mathlib, which is a large download (`lake exe cache get`).
-- **Not machine-checked at all:** the course prose, the video plan, and anything a lesson labels as from memory. Each lesson ends with a note saying which is which.
+- **Not machine-checked at all:** the course prose and anything a lesson labels as from memory. Each lesson ends with a note saying which is which.
 
 ### Some examples fail on purpose
 
@@ -46,7 +45,7 @@ You need [elan](https://github.com/leanprover/elan) for Lean, and the .NET SDK, 
 
 Everything here is open for anyone to reuse: in another course, a textbook, a lecture, a workshop, a video, a company training, or anything else. Copy it, cut it up, translate it, rewrite it, sell what you build with it. **No credit is required and you do not need to ask.**
 
-The Apache License normally asks you to keep its notices when you redistribute. For this repository the author waives that: you may reuse the author's text, code and video plan with no attribution, no notice and no copy of the licence. The licence is still there for anyone who wants its terms, including its patent grant and its disclaimer of warranty.
+The Apache License normally asks you to keep its notices when you redistribute. For this repository the author waives that: you may reuse the author's text and code with no attribution, no notice and no copy of the licence. The licence is still there for anyone who wants its terms, including its patent grant and its disclaimer of warranty.
 
 Two limits, neither of them the author's to waive. Do not present your version as official or endorsed by the people who make Lean, and the Lean name and logo remain subject to their owners' trademark policy. And if you reuse a claim, keep its label: the lessons say what was run, what was read and what is from memory, and a claim that loses its label looks more certain than it is.
 
