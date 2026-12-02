@@ -42,8 +42,16 @@ The course teaches from real error messages, so these files are **meant** to be 
 
 You need [elan](https://github.com/leanprover/elan) for Lean, and the .NET SDK, a JDK and Python 3 for the comparison code.
 
+## Use it in your own course
+
+Everything here is open for anyone to reuse: in another course, a textbook, a lecture, a workshop, a video, a company training, or anything else. Copy it, cut it up, translate it, rewrite it, sell what you build with it. **No credit is required and you do not need to ask.**
+
+The Apache License normally asks you to keep its notices when you redistribute. For this repository the author waives that: you may reuse the author's text, code and video plan with no attribution, no notice and no copy of the licence. The licence is still there for anyone who wants its terms, including its patent grant and its disclaimer of warranty.
+
+Two limits, neither of them the author's to waive. Do not present your version as official or endorsed by the people who make Lean, and the Lean name and logo remain subject to their owners' trademark policy. And if you reuse a claim, keep its label: the lessons say what was run, what was read and what is from memory, and a claim that loses its label looks more certain than it is.
+
 ## Licence
 
-Apache License 2.0, for the code and the text alike. See `LICENSE` and `NOTICE`.
+Apache License 2.0, for the code and the text alike, with the additional permission above: no credit or notice is required. See `LICENSE` and `NOTICE`.
 
 The course discusses other people's work, including a machine-written proof that was published without a licence. None of that work is copied here; only the course's own description of it.
