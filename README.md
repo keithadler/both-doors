@@ -1,6 +1,6 @@
-# Lean 4 for Mathematicians, Developers and Systems Implementors: course materials
+# Both Doors: Lean 4 for developers and mathematicians
 
-Everything behind the course, in one place: the course text, every piece of code the lessons show, and the plan for the companion video series.
+Course materials for *Lean 4 for Mathematicians, Developers and Systems Implementors*, in one place: the course text, every piece of code the lessons show, and the plan for the companion video series.
 
 **This is an independent project.** The author is not a member of the Lean FRO, the Mathlib Initiative, the Mathlib maintainers or any other body that develops or governs Lean. Nothing here is official or endorsed. For Lean itself go to [lean-lang.org](https://lean-lang.org) and the Lean Zulip. "Lean" is used only to name the language this course is about.
 
@@ -12,7 +12,7 @@ Everything behind the course, in one place: the course text, every piece of code
 | `code/lean-core/` | Lean examples that need only core Lean |
 | `code/lean-mathlib/` | Lean examples that need Mathlib, with the `lakefile.toml`, toolchain and manifest they were compiled against |
 | `code/csharp/`, `code/java/`, `code/python/` | The C#, Java and Python the lessons compare Lean with |
-| `video/` | The companion series: style frames, style guide, sound guide, an Episode 1 storyboard, and the series plan (113 episodes, 33 outlined in full) |
+| `video/` | The companion series: style frames, style guide, sound guide, an Episode 1 storyboard, the series plan (113 episodes, 33 outlined in full), and the channel art |
 | `check.sh` | Builds and runs the examples and prints what happened |
 
 ## What was checked
