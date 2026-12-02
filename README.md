@@ -25,8 +25,10 @@ The course's rule is to say what was run and what was not. The same applies here
 
 The course teaches from real error messages, so these files are **meant** to be rejected by Lean:
 
-- `code/lean-core/`: `Fail1.lean` to `Fail4.lean`, `Dec.lean`, `Debugging.lean`, `ZeroAdd.lean`
-- `code/lean-mathlib/`: `Mash.lean` (first theorem), `Outside.lean` (last example), `Vet.lean`, `Vet2.lean`
+- `code/lean-core/`: `Fail1.lean` to `Fail4.lean`, `Dec.lean`, `Debugging.lean`, `ZeroAdd.lean`, and every `Lesson…` file except `Lesson121Setup.lean`
+- `code/lean-mathlib/`: `Mash.lean` (first theorem), `Outside.lean` (last example), `Vet.lean`, `Vet2.lean`, `Lesson115Automation.lean`, `Lesson118Limits.lean`
+
+Each `Lesson…` file starts with a comment saying how many errors it is meant to produce and where. Files are named for the lesson they belong to: `Lesson127FirstTactics.lean` is Lesson 1.27.
 
 `check.sh` reports each file's result and does not treat these as a broken build.
 
