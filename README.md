@@ -25,8 +25,8 @@ The course's rule is to say what was run and what was not. The same applies here
 
 The course teaches from real error messages, so these files are **meant** to be rejected by Lean:
 
-- `code/lean-core/`: `Fail1.lean` to `Fail4.lean`, `Dec.lean`, `Debugging.lean`, `ZeroAdd.lean`, and every `Lesson…` file except `Lesson121Setup.lean`
-- `code/lean-mathlib/`: `Mash.lean` (first theorem), `Outside.lean` (last example), `Vet.lean`, `Vet2.lean`, `Lesson115Automation.lean`, `Lesson118Limits.lean`
+- `code/lean-core/`: `Fail1.lean` to `Fail4.lean`, `Dec.lean`, `Debugging.lean`, `ZeroAdd.lean`, and every `Lesson…` file except `Lesson121Setup.lean` and `Lesson108Midpoint.lean`
+- `code/lean-mathlib/`: `Mash.lean` (first theorem), `Outside.lean` (last example), `Vet.lean`, `Vet2.lean`, `Lesson115Automation.lean`, `Lesson118Limits.lean`, `Lesson120Certificates.lean`
 
 Each `Lesson…` file starts with a comment saying how many errors it is meant to produce and where. Files are named for the lesson they belong to: `Lesson127FirstTactics.lean` is Lesson 1.27.
 
@@ -38,6 +38,8 @@ Each `Lesson…` file starts with a comment saying how many errors it is meant t
 ./check.sh            # core Lean, C#, Java, Python
 ./check.sh mathlib    # also the Mathlib examples (downloads the Mathlib cache first)
 ```
+
+`check.sh` calls `lean` on each file directly because it is a script. Day to day you almost never do that: your editor runs Lean for you as you type, and `lake build` runs it when you build a project (the course's Lesson 1.21 explains).
 
 You need [elan](https://github.com/leanprover/elan) for Lean, and the .NET SDK, a JDK and Python 3 for the comparison code.
 
