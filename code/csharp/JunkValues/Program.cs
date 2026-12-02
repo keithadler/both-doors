@@ -1,0 +1,17 @@
+uint a = 3, b = 5;
+var d = a - b;
+Console.WriteLine(d);
+Console.WriteLine(Math.Sqrt(-1));
+Console.WriteLine(1.0 / 0);
+Console.WriteLine(-7 / 2);
+Console.WriteLine(-7 % 2);
+int n0 = 4;
+if (n0 > 5 && n0 < 3) throw new Exception("never runs");
+int Add(int n, int m) => m == 0 ? n : Add(n, m - 1) + 1;
+Console.WriteLine(Add(3, 0) + " " + Add(0, 3));
+bool all = true;
+for (int n = 0; n < 200; n++) all &= Enumerable.Range(0, n).Sum(i => 2 * i + 1) == n * n;
+Console.WriteLine(all);
+Console.WriteLine(Math.Round(0.125m, 2));
+Console.WriteLine(Math.Round(1.005, 2, MidpointRounding.AwayFromZero));
+Console.WriteLine(Math.Floor(-2.675m * 100 + 0.5m) / 100);

@@ -1,0 +1,13 @@
+Lean 4 for Mathematicians, Developers and Systems Implementors: course materials
+Copyright 2026 Keith Adler
+
+Licensed under the Apache License, Version 2.0.
+
+This is an independent project. It is not affiliated with, sponsored by or
+endorsed by the Lean FRO, the Mathlib Initiative or the Lean community's
+maintainer teams.
+
+The course text and the video plan were written with the help of Claude, an
+AI model made by Anthropic. Each lesson states which of its claims were
+checked by running code, which were read in a named source, and which are
+from memory.

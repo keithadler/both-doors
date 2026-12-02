@@ -1,0 +1,7 @@
+.lake/
+bin/
+obj/
+*.class
+*.olean
+*.ilean
+.DS_Store
